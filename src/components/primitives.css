@@ -1,0 +1,72 @@
+.avatar {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f0f2f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar__badge {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #163300;
+  color: #9fe870;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+}
+
+.currency-flag {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #163300;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  border: none;
+  border-radius: 40px;
+  background: #9fe870;
+  color: #0e0f0c;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #8ad95d;
+}
+
+.checkbox,
+.radio {
+  width: 20px;
+  height: 20px;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fce9e6;
+  color: #b3261e;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+}

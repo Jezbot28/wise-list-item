@@ -1,0 +1,35 @@
+.gallery {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+  text-align: left;
+}
+
+.gallery h1 {
+  margin-bottom: 4px;
+}
+
+.gallery > p {
+  color: #636a72;
+  margin-top: 0;
+  margin-bottom: 32px;
+}
+
+.gallery__row {
+  margin-bottom: 20px;
+}
+
+.gallery__label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #9099a0;
+  margin-bottom: 6px;
+}
+
+.gallery__item {
+  border: 1px solid #ebedee;
+  border-radius: 12px;
+}
